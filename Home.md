@@ -1,0 +1,30 @@
+Welcome to the ZInvisible wiki!
+
+To Do List
+- [ ] Run over singlemuon data
+- [ ] Run over TTZ MC
+
+Code work
+- [ ] Photon collections
+ - [ ] Define photon selection
+ - [ ] Add photon producer to tuplemaker 
+ - [ ] Add photons to top projection
+ - [ ] Implement selection in customize.h and baseline.h
+- [ ] Generalized plotting script 
+- [ ] Table dump for cutflows 
+- [ ] Update samples.cc with latest sample information 
+- [ ] Make Hongxuan stop using samples2.h
+- [ ] Top tagger b-faking improvements 
+
+Analysis 
+- [ ] Check photon cleaning around muons
+- [ ] check closure, particularly in high Zpt/MET and N(b) = 0 -> N(b) > 0
+- [ ] data/MC comparison
+ - [ ] raw kinematic quantities (ttbar and DY)
+ - [ ] compare DY->mumu MC to data samples 
+ - [ ] ttbar selection using emu selection 
+- [ ] leading/sub-leading jet pt/dR issues 
+- [ ] recalculate gen z-smearing, acceptance, and efficiency corrections with Spring15 samples 
+
+Documentation 
+- [ ] do it
