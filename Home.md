@@ -1,6 +1,8 @@
-Welcome to the ZInvisible wiki!
+#Welcome to the ZInvisible wiki!
 
-To Do List
+##To Do List
+
+Ntuple production
 - [ ] Run over singlemuon data
 - [ ] Run over TTZ MC
 
@@ -12,7 +14,7 @@ Code work
  - [ ] Implement selection in customize.h and baseline.h
 - [ ] Generalized plotting script 
 - [ ] Table dump for cutflows 
-- [ ] Update samples.cc with latest sample information 
+- [x] Update samples.cc with latest sample information 
 - [ ] Make Hongxuan stop using samples2.h
 - [ ] Top tagger b-faking improvements 
 
