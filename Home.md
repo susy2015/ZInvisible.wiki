@@ -4,7 +4,7 @@
 
 Ntuple production
 - [ ] Run over singlemuon data
-- [ ] Run over TTZ MC
+- [x] Run over TTZ MC
 
 Code work
 - [ ] Photon collections
