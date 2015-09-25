@@ -2,6 +2,10 @@
 
 ##To Do List
 
+plots we want to see
+- [ ] real b fraction (gen b) of each sample 
+- [ ] CSV values of faked jets 
+
 Ntuple production
 - [ ] Run over singlemuon data
 - [x] Run over TTZ MC
