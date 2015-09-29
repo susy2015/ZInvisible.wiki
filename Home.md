@@ -3,8 +3,9 @@
 ##To Do List
 
 plots we want to see
-- [ ] real b fraction (gen b) of each sample 
-- [ ] CSV values of faked jets 
+- [ ] real b fraction (gen b) of each sample
+ - [ ] harder than it sounds, insufficient gen info in NTuples 
+- [X] CSV values of faked jets 
 
 Ntuple production
 - [ ] Run over singlemuon data
