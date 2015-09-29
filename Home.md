@@ -24,6 +24,7 @@ Code work
 
 Analysis 
 - [ ] Check photon cleaning around muons
+ - [ ] Is this really the muon cleaning bug?
 - [ ] check closure, particularly in high Zpt/MET and N(b) = 0 -> N(b) > 0
 - [ ] data/MC comparison
  - [ ] raw kinematic quantities (ttbar and DY)
