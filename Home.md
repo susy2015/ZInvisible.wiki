@@ -6,6 +6,8 @@ plots we want to see
 - [ ] real b fraction (gen b) of each sample
  - [ ] harder than it sounds, insufficient gen info in NTuples 
 - [X] CSV values of faked jets 
+- [ ] Kinematic properties/n-jet in low vs. high CSV range
+- [ ] Kinematic n-jet in 0,1,2,3 b bins
 
 Ntuple production
 - [ ] Run over singlemuon data
