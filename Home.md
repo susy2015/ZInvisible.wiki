@@ -1,5 +1,16 @@
 #Welcome to the ZInvisible wiki!
 
+##To Do Thanksgiving 
+
+- [ ] check data vs MC
+- [ ] Check MC closure in relaxed cut region
+- [ ] Implement cutflow functionality
+- [ ] Create plots of Inclusive DY MC 
+- [ ] Implement lhe HT
+- [ ] Improve structuring of makePlots
+- [ ] Implement minituples for systematics 
+- [ ] Implement code to analyse minituples and create systematic outputs 
+
 ##To Do List
 
 plots we want to see
