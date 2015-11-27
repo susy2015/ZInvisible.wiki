@@ -8,7 +8,7 @@
 - [ ] Create plots of Inclusive DY MC 
 - [ ] Implement lhe HT
 - [ ] Improve structuring of makePlots
-- [ ] Implement minituples for systematics 
+- [x] Implement minituples for systematics 
 - [ ] Implement code to analyse minituples and create systematic outputs 
 - [ ] Fix MC closure
 
