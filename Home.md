@@ -11,6 +11,7 @@
 - [x] Implement minituples for systematics 
 - [ ] Implement code to analyse minituples and create systematic outputs 
 - [ ] Fix MC closure
+- [ ] Implement trigger/lepton efficiencies
 
 ##To Do List
 
