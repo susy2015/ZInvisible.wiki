@@ -1,5 +1,24 @@
 #Welcome to the ZInvisible wiki!
 
+##To Do For Dec 17
+
+- [ ] Make slides
+- [ ] Make signal region BG estimate for comparison plots for Zhenbin (https://gist.github.com/zhenbinwu/ce4e9034971dac4236f1)
+- [ ] Loose HT plots (200, 300, 400, 500 GeV HT cuts)
+- [ ] Systematics
+ - [ ] Tight N(b) = 0 nSearchBin plot for data and MC
+ - [ ] After Njet weighting get Data/MC shape factors for 
+  - [ ] MET
+  - [ ] MT2
+  - [ ] Njet
+  - [ ] Nb
+  - [ ] Nt
+  - [ ] Jet Pt
+  - [ ] Muon Pt
+  - [ ] Ht
+ - [ ] NJet weight uncertainties
+ - [ ] N(b) normalization scale uncertainties
+
 ##To Do Thanksgiving 
 
 - [ ] check data vs MC
