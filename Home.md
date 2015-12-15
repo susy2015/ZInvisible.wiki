@@ -14,7 +14,7 @@
  2. Njet weight systematic 
  3. Nb=0 normalization
  4. shape unc from loose region
- 4. Final prediction
+ 5. Final prediction
 
 - [ ] Make signal region BG estimate for comparison plots for Zhenbin (https://gist.github.com/zhenbinwu/ce4e9034971dac4236f1)
 - [ ] Loose HT plots (200, 300, 400, 500 GeV HT cuts)
