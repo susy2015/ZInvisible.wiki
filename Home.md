@@ -64,6 +64,9 @@ Code work
 - [x] Update samples.cc with latest sample information 
 - [x] Make Hongxuan stop using samples2.h
 - [ ] Top tagger b-faking improvements 
+- [ ] Implement lepton efficiencies
+- [ ] Implement b-tag scale factors
+- [ ] Write smaller fitter for the shape systematics
 
 Analysis 
 - [x] Check photon cleaning around muons
@@ -76,6 +79,7 @@ Analysis
 - [x] leading/sub-leading jet pt/dR issues 
 - [x] recalculate acceptance, and efficiency corrections with Spring15 samples 
 - [ ] recalculate gen z-smearing,
+- [ ] Check closure of b-faking method in loose region
 
 Documentation 
 - [ ] do it
