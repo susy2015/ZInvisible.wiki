@@ -2,13 +2,13 @@
 
 ##To Do For Dec 17
 
-- [ ] Make slides
- - [ ] njet weights: data/mc in mumu, emu (g1b) and resulting DY/Z weight in nice plot
- - [ ] nsearchbin plot with final prediction + any systematics we have
- - [ ] normalization weight in tight region 
- - [ ] MC closure in backup
- - [ ] shape variations: HT etc
- - [ ] 0b tight control region, data vs mc, nsearchbin
+- [x] Make slides
+ - [x] njet weights: data/mc in mumu, emu (g1b) and resulting DY/Z weight in nice plot
+ - [x] nsearchbin plot with final prediction + any systematics we have
+ - [x] normalization weight in tight region 
+ - [x] MC closure in backup
+ - [x] shape variations: HT etc
+ - [x] 0b tight control region, data vs mc, nsearchbin
 
  1. Method
  2. Njet weight systematic 
@@ -16,7 +16,7 @@
  4. shape unc from loose region
  5. Final prediction
 
-- [ ] Make signal region BG estimate for comparison plots for Zhenbin (https://gist.github.com/zhenbinwu/ce4e9034971dac4236f1)
+- [x] Make signal region BG estimate for comparison plots for Zhenbin (https://gist.github.com/zhenbinwu/ce4e9034971dac4236f1)
 - [ ] Loose HT plots (200, 300, 400, 500 GeV HT cuts)
 - [ ] Systematics
  - [ ] Tight N(b) = 0 nSearchBin plot for data and MC
