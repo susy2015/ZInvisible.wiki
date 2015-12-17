@@ -19,8 +19,8 @@
 - [x] Make signal region BG estimate for comparison plots for Zhenbin (https://gist.github.com/zhenbinwu/ce4e9034971dac4236f1)
 - [ ] Loose HT plots (200, 300, 400, 500 GeV HT cuts)
 - [ ] Systematics
- - [ ] Tight N(b) = 0 nSearchBin plot for data and MC
-  - [ ] Apply normalization weight to DY (make new histo file, and run makeplots)
+ - [x] Tight N(b) = 0 nSearchBin plot for data and MC
+  - [x] Apply normalization weight to DY (make new histo file, and run makeplots)
  - [ ] After Njet weighting get Data/MC shape factors for 
   - [ ] MET
   - [ ] MT2
@@ -30,21 +30,19 @@
   - [ ] Jet Pt
   - [ ] Muon Pt
   - [ ] Ht
- - [ ] NJet weight uncertainties
- - [ ] N(b) normalization scale uncertainties
+ - [x] NJet weight uncertainties
+ - [x] N(b) normalization scale uncertainties
 
 ##To Do Thanksgiving 
 
-- [ ] check data vs MC
-- [ ] Check MC closure in relaxed cut region
+- [x] check data vs MC
+- [x] Check MC closure in relaxed cut region
 - [x] Implement cutflow functionality
 - [x] Create plots of Inclusive DY MC 
 - [x] Implement lhe HT
-- [ ] Improve structuring of makePlots
 - [x] Implement minituples for systematics 
 - [x] Implement code to analyse minituples and create systematic outputs 
-- [ ] Fix MC closure
-- [ ] Implement trigger/lepton efficiencies
+
 
 ##To Do List
 
@@ -63,10 +61,12 @@ Code work
 - [ ] Table dump for cutflows 
 - [x] Update samples.cc with latest sample information 
 - [x] Make Hongxuan stop using samples2.h
-- [ ] Top tagger b-faking improvements 
+- [ ] Top tagger b-faking improvements - full combinatorics (do later)
 - [ ] Implement lepton efficiencies
 - [ ] Implement b-tag scale factors
-- [ ] Write smaller fitter for the shape systematics
+- [ ] Implement trigger efficiencies
+- [ ] Write small fitter for the shape systematics
+- [ ] Improve structuring of makePlots
 
 Analysis 
 - [x] Check photon cleaning around muons
@@ -78,8 +78,11 @@ Analysis
  - [x] ttbar selection using emu selection 
 - [x] leading/sub-leading jet pt/dR issues 
 - [x] recalculate acceptance, and efficiency corrections with Spring15 samples 
-- [ ] recalculate gen z-smearing,
-- [ ] Check closure of b-faking method in loose region
+- [ ] recalculate gen z-smearing + do it for electrons
+- [ ] Check closure of b-faking method in loose region, in particular data
+- [ ] Decide how to deal with double counting of uncertainties between normalization unc and bin-by-bin data stat unc. 
+- [ ] Fix MC closure for electrons
+
 
 Documentation 
-- [ ] do it
+- [ ] do it!!!
