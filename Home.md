@@ -17,7 +17,7 @@
  5. Final prediction
 
 - [x] Make signal region BG estimate for comparison plots for Zhenbin (https://gist.github.com/zhenbinwu/ce4e9034971dac4236f1)
-- [ ] Loose HT plots (200, 300, 400, 500 GeV HT cuts)
+- [x] Loose HT plots (200, 300, 400, 500 GeV HT cuts)
 - [ ] Systematics
  - [x] Tight N(b) = 0 nSearchBin plot for data and MC
   - [x] Apply normalization weight to DY (make new histo file, and run makeplots)
