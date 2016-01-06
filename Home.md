@@ -22,14 +22,14 @@
  - [x] Tight N(b) = 0 nSearchBin plot for data and MC
   - [x] Apply normalization weight to DY (make new histo file, and run makeplots)
  - [ ] After Njet weighting get Data/MC shape factors for 
-  - [ ] MET
-  - [ ] MT2
-  - [ ] Njet
-  - [ ] Nb
-  - [ ] Nt
-  - [ ] Jet Pt
-  - [ ] Muon Pt
-  - [ ] Ht
+   - [ ] MET: rebin according to signal region bin edges (can be done in fitter)
+   - [ ] MT2
+   - [ ] Njet
+   - [ ] Nb
+   - [ ] Nt
+   - [ ] Jet Pt
+   - [ ] Muon Pt
+   - [ ] Ht
  - [x] NJet weight uncertainties
  - [x] N(b) normalization scale uncertainties
 
@@ -67,6 +67,7 @@ Code work
 - [ ] Implement trigger efficiencies
 - [ ] Write small fitter for the shape systematics
 - [ ] Improve structuring of makePlots
+- [ ] Add Plotter functionality to use variable bin widths
 
 Analysis 
 - [x] Check photon cleaning around muons
