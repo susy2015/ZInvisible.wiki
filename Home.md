@@ -18,18 +18,18 @@
 
 - [x] Make signal region BG estimate for comparison plots for Zhenbin (https://gist.github.com/zhenbinwu/ce4e9034971dac4236f1)
 - [x] Loose HT plots (200, 300, 400, 500 GeV HT cuts)
-- [ ] Systematics
+- [x] Systematics
  - [x] Tight N(b) = 0 nSearchBin plot for data and MC
   - [x] Apply normalization weight to DY (make new histo file, and run makeplots)
- - [ ] After Njet weighting get Data/MC shape factors for 
-   - [ ] MET: rebin according to signal region bin edges (can be done in fitter)
-   - [ ] MT2
-   - [ ] Njet
-   - [ ] Nb
-   - [ ] Nt
-   - [ ] Jet Pt
-   - [ ] Muon Pt
-   - [ ] Ht
+ - [x] After Njet weighting get Data/MC shape factors for 
+   - [x] MET: rebin according to signal region bin edges (can be done in fitter)
+   - [x] MT2
+   - [x] Njet
+   - [x] Nb
+   - [x] Nt
+   - [x] Jet Pt
+   - [x] Muon Pt
+   - [x] Ht
  - [x] NJet weight uncertainties
  - [x] N(b) normalization scale uncertainties
 
@@ -58,16 +58,16 @@ Ntuple production
 - [x] Run over TTZ MC
 
 Code work
-- [ ] Table dump for cutflows 
+- [x] Table dump for cutflows 
 - [x] Update samples.cc with latest sample information 
 - [x] Make Hongxuan stop using samples2.h
 - [ ] Top tagger b-faking improvements - full combinatorics (do later)
 - [ ] Implement lepton efficiencies
 - [ ] Implement b-tag scale factors
 - [ ] Implement trigger efficiencies
-- [ ] Write small fitter for the shape systematics
+- [x] Write small fitter for the shape systematics
 - [ ] Improve structuring of makePlots
-- [ ] Add Plotter functionality to use variable bin widths
+- [x] Add Plotter functionality to use variable bin widths
 
 Analysis 
 - [x] Check photon cleaning around muons
@@ -81,8 +81,9 @@ Analysis
 - [x] recalculate acceptance, and efficiency corrections with Spring15 samples 
 - [ ] recalculate gen z-smearing + do it for electrons
 - [ ] Check closure of b-faking method in loose region, in particular data
-- [ ] Decide how to deal with double counting of uncertainties between normalization unc and bin-by-bin data stat unc. 
+- [x] Decide how to deal with double counting of uncertainties between normalization unc and bin-by-bin data stat unc. 
 - [ ] Fix MC closure for electrons
+- [ ] Do systematics for loose <-> tight 
 
 
 Documentation 
