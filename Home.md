@@ -1,5 +1,12 @@
 #Welcome to the ZInvisible wiki!
 
+## To do for Tuesday Jan 26
+
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
 ##To Do For Dec 17
 
 - [x] Make slides
