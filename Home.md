@@ -2,7 +2,7 @@
 
 ## To do for Tuesday Jan 26
 
-- [ ] Make table of prediction with uncertainties, follow existing format
+- [x] Make table of prediction with uncertainties, follow existing format
 - [ ] Make summary table of systematics
 - [ ] Add scale syst plot
 - [ ] Add lines on search bin plots
@@ -94,7 +94,7 @@ Analysis
 - [x] Decide how to deal with double counting of uncertainties between normalization unc and bin-by-bin data stat unc. 
 - [ ] Fix MC closure for electrons
 - [ ] Do systematics for loose <-> tight 
-
+- [ ] Normalize scale and pdf uncertainty inputs in the 0b region
 
 Documentation 
 - [ ] do it!!!
