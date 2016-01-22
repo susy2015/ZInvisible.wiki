@@ -6,7 +6,7 @@
 - [ ] Make summary table of systematics
 - [ ] Add scale syst plot
 - [ ] Add lines on search bin plots
-- [ ] investigate met systematic weirdness
+- [x] investigate met systematic weirdness
 - [ ] Do tight <-> loose systematic
 - [ ] Decide how to deal with MT2>0 for the shape systematics
 
