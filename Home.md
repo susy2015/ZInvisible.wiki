@@ -1,14 +1,17 @@
 #Welcome to the ZInvisible wiki!
 
-## To do for Tuesday Jan 26
+## To do for Friday Jan 29
 
 - [x] Make table of prediction with uncertainties, follow existing format
-- [ ] Make summary table of systematics
-- [ ] Add scale syst plot
-- [ ] Add lines on search bin plots
+- [v] Make summary table of systematics
+- [x] Add scale syst plot
+- [x] Add lines on search bin plots
 - [x] investigate met systematic weirdness
 - [ ] Do tight <-> loose systematic
 - [ ] Decide how to deal with MT2>0 for the shape systematics
+- [ ] Propagate trigger efficiency to prediction (plot exists)
+- [ ] Update MC stats for gamma statistics
+- [ ] Finish documentation
 
 ##To Do For Dec 17
 
