@@ -97,7 +97,7 @@ Analysis
 - [x] Decide how to deal with double counting of uncertainties between normalization unc and bin-by-bin data stat unc. 
 - [ ] Fix MC closure for electrons
 - [ ] Do systematics for loose <-> tight 
-- [ ] Normalize scale and pdf uncertainty inputs in the 0b region
+- [x] Normalize scale and pdf uncertainty inputs in the 0b region
 
 Documentation 
-- [ ] do it!!!
+- [x] do it!!!
