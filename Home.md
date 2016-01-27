@@ -3,14 +3,14 @@
 ## To do for Friday Jan 29
 
 - [x] Make table of prediction with uncertainties, follow existing format
-- [v] Make summary table of systematics
+- [x] Make summary table of systematics
 - [x] Add scale syst plot
 - [x] Add lines on search bin plots
 - [x] investigate met systematic weirdness
 - [ ] Do tight <-> loose systematic
-- [ ] Decide how to deal with MT2>0 for the shape systematics
-- [ ] Propagate trigger efficiency to prediction (plot exists)
-- [ ] Update MC stats for gamma statistics
+- [ ] Decide how to describe MT2>0 for the shape systematics
+- [x] Propagate trigger efficiency to prediction (plot exists)
+- [x] Update MC stats for gamma statistics
 - [ ] Finish documentation
 
 ##To Do For Dec 17
