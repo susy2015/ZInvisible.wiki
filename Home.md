@@ -1,5 +1,11 @@
 #Welcome to the ZInvisible wiki!
 
+## Arc Comments
+
+- [ ] b-tag scale factors + uncertainty
+- [ ] top-pt reweighting + uncertainty 
+- [ ] add nb >= 2 and nt >=1 loose Data/MC plots
+
 ## To do for Friday Jan 29
 
 - [x] Make table of prediction with uncertainties, follow existing format
@@ -7,11 +13,11 @@
 - [x] Add scale syst plot
 - [x] Add lines on search bin plots
 - [x] investigate met systematic weirdness
-- [ ] Do tight <-> loose systematic
-- [ ] Decide how to describe MT2>0 for the shape systematics
+- [X] Do tight <-> loose systematic
+- [X] Decide how to describe MT2>0 for the shape systematics
 - [x] Propagate trigger efficiency to prediction (plot exists)
 - [x] Update MC stats for gamma statistics
-- [ ] Finish documentation
+- [X] Finish documentation
 
 ##To Do For Dec 17
 
