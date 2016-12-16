@@ -47,6 +47,30 @@ python makeReweightingHisto.py --shape -f <mynewrootfile>
 
 The output of this step is a file called `syst_shape.root`, which will be needed for subsequent steps, and some plots `shapeSyst_*`. 
 
+
+### Njet weight systematics
+
+For this you need the minituples (with a local filelist, check with Joe), the `dataMCweights.root` file, and the `syst_shape.root` file.
+
+Run:
+```
+./nJetWgtSyst
+```
+
+This will take some time. The output will be a file called `syst_nJetWgt.root`, and a file called `Corrolation_MET-MT2.root` (although I forget what that was for again).
+
+### Get the systematics from the 1D shape differences
+
+You need the `syst_shape.root` file to be up to date for this. You also need a directory called `Syst_plots` for plots to appear in. 
+
+Run: 
+
+```
+./systematics
+```
+
+This will take some time. At the end you should get a file called `systematics.root`.
+
 ### PDF and scale systematics
 
 ```
@@ -73,7 +97,11 @@ The output is a file called `syst_all.root`. It will also print the datacard to 
 
 ## Step 5: Final plot
 
+Make sure the filepaths in the `moneyplot.C` file are all up to date and pointing to valid files. Then just run: 
+
 ```
 # Run moneyplot
 ./moneyplot
 ```
+
+The output is our final prediction in plot form. It should also make a table.
