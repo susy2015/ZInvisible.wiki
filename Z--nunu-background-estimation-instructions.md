@@ -63,6 +63,8 @@ This will take some time. The output will be a file called `syst_nJetWgt.root`, 
 
 You need the `syst_shape.root` file to be up to date for this. You also need a directory called `Syst_plots` for plots to appear in. 
 
+Remember that this text file needs to be updated minituple-ZJetsToNuNu.txt!! This looks for the mini tuple added file.
+
 Run: 
 
 ```
