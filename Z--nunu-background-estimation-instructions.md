@@ -100,7 +100,7 @@ The output is a file called `syst_all.root`. It will also print the datacard to 
 ## Step 5: Final plot
 
 Make sure the filepaths in the `moneyplot.C` file are all up to date and pointing to valid files. Then just run: 
-
+Remember !!! money plot has the root file hard coded in it.
 ```
 # Run moneyplot
 ./moneyplot
