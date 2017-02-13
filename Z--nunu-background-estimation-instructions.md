@@ -35,6 +35,9 @@ makeplots automatically picks up the Njets weights that are in your area, so whe
 
 The output of this step will be called mynewrootfile in the following.
 
+## Step 3.1: for the note to produce the SF plots 
+scalefactorplot.C this needs to be run ./scalefactorplot
+
 ## Step 4: Systematics!
 
 Computing the systematics is done in various steps, which are detailed in the following sections. 
