@@ -37,6 +37,7 @@ The output of this step will be called mynewrootfile in the following.
 
 ## Step 3.1: for the note to produce the SF plots 
 scalefactorplot.C this needs to be run ./scalefactorplot
+This file is hard coded with where the file is please edit the file!!
 
 ## Step 4: Systematics!
 
